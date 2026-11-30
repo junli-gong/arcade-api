@@ -4,7 +4,7 @@ This Hono service runs on Node.js. MongoDB stores users, revocable sessions and 
 
 ## Run
 
-Use Node 22.12 or newer. Install dependencies with `npm ci`, set `MONGODB_URI` to a database URI that includes the database name, then run `npm start`. The service listens on `PORT` (3001 by default). `GET /health` checks the database connection. The local preview described in the parent Project 3 README can run the app, API and a dedicated MongoDB together before publication of the rules package.
+Use Node 22.12 or newer. Run `npm ci`, copy `.env.example` to `.env`, and set `MONGODB_URI` to a MongoDB URI that includes the database name. Start the API with `npm start`. It listens on `PORT` (3001 by default). A request to `GET /health` checks the database connection.
 
 The Render Blueprint in this repository configures a Node web service. Set the database connection in Render and allow the service’s outbound addresses in Atlas. Use a database user with read/write access to the project database. The API creates indexes when it starts.
 
