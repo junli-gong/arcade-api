@@ -2,6 +2,8 @@
 
 This Hono service runs on Node.js. MongoDB stores users, revocable sessions and two-player Battleship games. SvelteKit calls this API on the player’s behalf.
 
+Deployed at <https://junli-arcade-api.onrender.com> on Render. Players use it through the [arcade site](https://junli-arcade.onrender.com); `GET /health` reports the database connection.
+
 ## Run
 
 Use Node 22.12 or newer. Run `npm ci`, copy `.env.example` to `.env`, and set `MONGODB_URI` to a MongoDB URI that includes the database name. Start the API with `npm start`. It listens on `PORT` (3001 by default). A request to `GET /health` checks the database connection.
