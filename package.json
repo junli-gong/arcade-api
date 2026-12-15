@@ -11,11 +11,12 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@hono/node-server": "^1.19.0",
+    "@hono/node-server": "^2.1.13",
     "@junli-gong/arcade-core": "^2.1.0",
     "bcrypt": "^6.0.0",
-    "hono": "^4.10.0",
-    "mongodb": "^6.20.0"
+    "hono": "^4.13.27",
+    "mongodb": "^6.20.0",
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "mongodb-memory-server-core": "^10.3.0"
