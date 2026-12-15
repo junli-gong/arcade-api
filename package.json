@@ -1,6 +1,6 @@
 {
   "name": "junlis-arcade-api",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.13",
-    "@junli-gong/arcade-core": "^2.1.0",
+    "@junli-gong/arcade-core": "^2.2.0",
     "bcrypt": "^6.0.0",
     "hono": "^4.13.27",
     "mongodb": "^6.20.0",

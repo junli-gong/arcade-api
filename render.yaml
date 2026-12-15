@@ -1,9 +1,9 @@
 services:
   - type: web
-    name: junli-arcade-api
+    name: junli-arcade4-api
     runtime: node
     plan: free
-    branch: main
+    branch: project4
     buildCommand: npm ci --omit=dev
     startCommand: npm start
     healthCheckPath: /health
@@ -11,4 +11,14 @@ services:
       - key: NODE_VERSION
         value: "24"
       - key: MONGODB_URI
+        sync: false
+      - key: TICKET_SECRET
+        sync: false
+      - key: SITE_ORIGIN
+        sync: false
+      - key: GITHUB_CLIENT_ID
+        sync: false
+      - key: GITHUB_CLIENT_SECRET
+        sync: false
+      - key: GITHUB_REDIRECT_URI
         sync: false
