@@ -244,6 +244,8 @@ test('a disconnected turn forfeits while a second room stays independent', async
     takeUntil(peer, 'state', (state) => state.status === 'active')));
   firstPeers[1].send('bid', { quantity: 1, face: 2, winnerId: users[1].user.id });
   assert.equal((await firstPeers[1].take('error')).code, 'BAD_MESSAGE');
+  firstPeers[2].send('gameOver', { winnerId: users[2].user.id });
+  assert.equal((await firstPeers[2].take('error')).code, 'BAD_MESSAGE');
   firstPeers[0].socket.close();
   const offline = await takeUntil(firstPeers[1], 'state', (state) =>
     state.players[0].online === false && state.graceDeadline);
