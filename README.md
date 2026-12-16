@@ -4,6 +4,8 @@ This Hono/Node service manages accounts, Battleship, and live Liar’s Dice. Mon
 
 Project 4 uses the `project4` branch, a new Render service, and a separate `arcade4` Atlas database. The Project 3 service is independent.
 
+Live API: <https://junli-arcade4-api.onrender.com> · Live site: <https://junli-arcade4.onrender.com/games/liars-dice>
+
 ## Run locally
 
 Use Node 22.12 or newer. Run `npm ci`, copy `.env.example` to `.env`, and set `MONGODB_URI`, `TICKET_SECRET`, and `SITE_ORIGIN`. The URI must select the intended database. Run `npm start`; the default port is 3001. `GET /health` checks MongoDB.
